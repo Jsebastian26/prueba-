@@ -1,0 +1,136 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #0b0b0f;
+    color: #f5f5f5;
+    line-height: 1.5;
+    background-image: url(https://img.freepik.com/psd-gratis/fondo-musica-instrumentos_1419-2400.jpg?semt=ais_hybrid&w=740&q=80);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+section {
+    margin: 3rem 0;
+}
+
+h1, h2, h3 {
+    margin-bottom: 1rem;
+    color:white;
+}
+
+
+
+
+@media (max-width: 768px) {
+
+    body {
+        font-size: 14px;
+    }
+
+    main {
+        width: 95%;
+    }
+
+    section {
+        margin: 2rem 0;
+    }
+
+    /* Hint clave */
+    /* piensa en:
+       - menús colapsables
+       - layouts en columna
+       - imágenes adaptativas
+    */
+}
+
+
+.hero__overlay img{
+  border-radius: 10px;        
+  height: 100vh;
+  
+
+}
+.bo{
+   position:absolute;
+   top: 120%;
+   left: 35%;
+   transform: translate(-50%,-50%);
+   background-color: rgb(7, 8, 3);
+   color: rgb(255, 255, 255);
+   
+}
+button:hover{
+    background-color:rgb(241, 243, 241);
+ }
+ .logo-5{
+    height: 100px;
+    width: 100px;
+ }
+
+nav{ 
+    display: flex;
+    justify-content: flex-end;
+             
+    top: 10%;                        
+    left: 0;    
+} 
+ nav ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    
+}
+ .nav-list{
+    
+    display: flex;
+    justify-content: space-around;
+    text-decoration: none;
+   
+ }
+ table {
+  border-collapse: collapse; 
+  width: 100%;
+  
+  color: white;
+  text-align: center;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  
+}
+
+table, th, td {
+  border: 2px solid rgb(243, 241, 241); 
+}
+
+.about__content img{
+    width: 50%;
+    display:flex;
+
+
+}
+.mediacon-tainer{
+    display: flex;
+    
+}
+.mediagrid img{
+  width: 300px; 
+  height: 200px; 
+  
+}
